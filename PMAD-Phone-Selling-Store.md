@@ -10,8 +10,8 @@ Linking to the Database
  <details>
     <summary> <b>Stock</b></summary><br/>
 
-clsStock || StockID, StockName, WarehouseNo, Location, Quantity, Barcode <br>
-clsStockCollection<br>
+[clsStock](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSClasses/Stock/ClsStock.cs) || StockID, StockName, WarehouseNo, Location, Quantity, Barcode <br>
+[clsStockCollection](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSClasses/Stock/clsStockCollection.cs)<br>
 
 </details>
 
@@ -27,8 +27,8 @@ clsStockCollection<br>
 <details>
     <summary> <b>Stock</b></summary><br/>
 
-tstStock || StockID, StockName, WarehouseNo, Location, Quantity, Barcode <br>
-tstStockCollection <br>
+[tstStock](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStock.cs) || StockID, StockName, WarehouseNo, Location, Quantity, Barcode <br>
+[tstStockCollection](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStockCollection.cs) <br>
 
 </details>
 
@@ -42,16 +42,16 @@ tstStockCollection <br>
 <details>
     <summary> <b>Stock</b></summary><br/>
 
-AStock.aspx <br>
-AStock.aspx.cs <br>
-BookMain.aspx <br>
-BookMain.aspx.cs <br>
-StockAdd.aspx <br>
-StockAdd.aspx.cs <br>
-StockDel.aspx <br>
-StockDel.aspx.cs <br>
-StockViewer.aspx <br>
-StockViewer.aspx.cs <br>
+[AStock.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/AStock.aspx) <br>
+[AStock.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/AStock.aspx.cs) <br>
+[StockMain.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockMain.aspx)  <br>
+[StockMain.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockMain.aspx.cs)  <br>
+[StockAdd.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockAdd.aspx)  <br>
+[StockAdd.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockAdd.aspx.cs)  <br>
+[StockDel.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockDel.aspx)  <br>
+[StockDel.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockDel.aspx.cs)  <br>
+[StockViewer.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockViewer.aspx)  <br>
+[StockViewer.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockViewer.aspx.cs)  <br>
 
 </details>
 
