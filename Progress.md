@@ -1,1 +1,21 @@
-# Progress
+| #| Progress |
+| --- | --- |
+| [Staff Management]() | --- |
+| [Stock Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Stock-Management) | 90% |
+| [Phones Management]() | --- |
+| [Customer Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Customer-Management) | --- |
+
+
+
+# Staff Management <br>
+N/A <br>
+# Stock Management <br>
+
+[PSSClasses](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PSSClasses/Stock)- (100%) <br>
+[PSSFrontOffice](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PSSFrontOffice/Stock) (80%) <br>
+[PhoneSystemTesting](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PhoneSystemTesting/Stock) (100%) <br>
+
+# Phones Management <br>
+N/A <br>
+# Customer Management <br>
+N/A <br>
