@@ -21,6 +21,19 @@ Linking to the Database
 </details>
 
 
+<details>
+    <summary> <b>Staff </b></summary><br/>
+
+</details>
+
+
+
+<details>
+    <summary> <b>Phones </b></summary><br/>
+
+</details>
+
+
 
 ### **Creating the test project (PhoneSystemTesting)**
 
@@ -36,6 +49,19 @@ Linking to the Database
     <summary> <b>Customer</b></summary><br/>
 
 </details>
+
+<details>
+    <summary> <b>Staff </b></summary><br/>
+
+</details>
+
+
+
+<details>
+    <summary> <b>Phones </b></summary><br/>
+
+</details>
+
 
 ### **Creating the Facing Web Project (PSSFrontOffice)**
 
@@ -60,9 +86,50 @@ Linking to the Database
 
 </details>
 
-### **Creating the Staff Facing Back Office Project (PSSBackOffice)**
 <details>
-    <summary> <b>Not Started</b></summary><br/>
+    <summary> <b>Staff </b></summary><br/>
+
+</details>
+
+
+
+<details>
+    <summary> <b>Phones </b></summary><br/>
+
+</details>
+
+
+### **Creating the Staff Facing Back Office Project (PSSBackOffice)**
+
+
+
+
+
+<details>
+    <summary> <b>Stock </b></summary><br/>
+Not Started
+</details>
+
+
+
+<details>
+    <summary> <b>Customer </b></summary><br/>
+
+</details>
+
+
+
+
+
+<details>
+    <summary> <b>Staff </b></summary><br/>
+
+</details>
+
+
+
+<details>
+    <summary> <b>Phones </b></summary><br/>
 
 </details>
 
