@@ -2,7 +2,7 @@
 
 
 
-## Skeleton Comprises of:
+## Whole System Comprises of:
 
 ### **Creating the Class Library (PSSClasses)**
 
