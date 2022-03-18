@@ -106,6 +106,9 @@ StockName, WarehouseNo, Location, Quantity, Barcode <br>
 [StockNameMid](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/abaed3c514b0d94f32dd4904ec50d251f2c7a7a0/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStock.cs#L996)  <br>
 [StockNameExtremeMax](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/abaed3c514b0d94f32dd4904ec50d251f2c7a7a0/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStock.cs#L1013)  <br>
 
+Total clsStock tests = 57
+![image](https://user-images.githubusercontent.com/41834061/159081080-7d568867-5a5d-44b0-ad43-18556080f03b.png)
+![image](https://user-images.githubusercontent.com/41834061/159081142-d5189fe8-5562-4744-92ec-7a743dd63281.png)
 
 
 ## **tstStockCollection.cs**  <br>
@@ -120,3 +123,7 @@ StockName, WarehouseNo, Location, Quantity, Barcode <br>
 [ReportByLocationMethodOK](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/abaed3c514b0d94f32dd4904ec50d251f2c7a7a0/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStockCollection.cs#L220)  <br>
 [ReportByLocationTestDataFound](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/abaed3c514b0d94f32dd4904ec50d251f2c7a7a0/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStockCollection.cs#L233)  <br>
 [TwoRecordsPresent](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/abaed3c514b0d94f32dd4904ec50d251f2c7a7a0/Phone%20Selling%20System/PhoneSystemTesting/Stock/tstStockCollection.cs#L298)  <br>
+
+Total clsStockCollection tests = 8
+
+![image](https://user-images.githubusercontent.com/41834061/159080957-45ab09c2-39af-4f99-9ea6-6d330cd85fb5.png)
