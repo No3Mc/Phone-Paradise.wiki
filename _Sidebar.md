@@ -1,5 +1,5 @@
+* [Initial-Deliverable](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Initial-Deliverable---Team-ABC)
 * [PMAD Phone Selling Store](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/PMAD-Phone-Selling-Store)
-
 ---
 * [Progress](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Progress)
 * Staff Management
