@@ -6,7 +6,7 @@
 
 ### **Creating the Class Library (PSSClasses)**
 
-Linking to the Database
+[Linking to the Database](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/a0f4d96a67c4028897bfd2fb798228a5ef9ef858/Phone%20Selling%20System/PSSClasses/clsDataConnection.cs#L14)
  <details>
     <summary> <b>Stock</b></summary><br/>
 
