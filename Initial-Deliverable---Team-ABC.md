@@ -1,7 +1,15 @@
                                              Initial Deliverable - Team ABC
 
 
-                                     Syed Naqvi - Stock Management - P2652259
+
+# Ethan Frizzell
+# Luke Lydiatt
+# Kye Staples
+# Aqeel Ahmed
+# Mahammad Talha
+
+
+# Syed Naqvi - Stock Management - P2652259
 
 ## Specification
 
@@ -221,32 +229,15 @@ System looks for the validation of the data entered.
 
 ![image](https://user-images.githubusercontent.com/41834061/159085624-dbe6bfa2-594e-441b-b253-038ccf445f39.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
