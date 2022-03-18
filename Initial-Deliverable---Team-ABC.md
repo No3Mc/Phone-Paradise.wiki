@@ -3,11 +3,57 @@
 
 
 # Ethan Frizzell
+## Specification <br>
+## Event Tables <br>
+## Use Case Diagram <br>
+## Use Case Description <br>
+## Add <br>
+## Delete <br>
+## Edit <br>
+## Find <br>
+## Filter <br>
+## Validates <br>
+## Prototype Designs <br>
+## Sequence Diagram <br>
 # Luke Lydiatt
-# Kye Staples
+## Specification <br>
+## Event Tables <br>
+## Use Case Diagram <br>
+## Use Case Description <br>
+## Add <br>
+## Delete <br>
+## Edit <br>
+## Find <br>
+## Filter <br>
+## Validates <br>
+## Prototype Designs <br>
+## Sequence Diagram <br>
 # Aqeel Ahmed
+## Specification <br>
+## Event Tables <br>
+## Use Case Diagram <br>
+## Use Case Description <br>
+## Add <br>
+## Delete <br>
+## Edit <br>
+## Find <br>
+## Filter <br>
+## Validates <br>
+## Prototype Designs <br>
+## Sequence Diagram <br>
 # Mahammad Talha
-
+## Specification <br>
+## Event Tables <br>
+## Use Case Diagram <br>
+## Use Case Description <br>
+vAdd <br>
+## Delete <br>
+## Edit <br>
+## Find <br>
+## Filter  <br>
+## Validates Product <br>
+## Prototype Designs <br>
+## Sequence Diagram <br>
 
 # Syed Naqvi - Stock Management - P2652259
 
