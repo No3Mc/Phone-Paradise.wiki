@@ -18,7 +18,7 @@
 [StockViewer.aspx](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockViewer.aspx)  <br>
 [StockViewer.aspx.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSFrontOffice/Stock/StockViewer.aspx.cs)  <br>
 
-### PSSClasses : 
+## PSSClasses : 
 
 [ClsStock.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSClasses/Stock/ClsStock.cs)  <br>
 [clsStockCollection.cs](https://github.com/No3Mc/PMAD-Phone-Selling-Store/blob/main/Phone%20Selling%20System/PSSClasses/Stock/clsStockCollection.cs)  <br>
