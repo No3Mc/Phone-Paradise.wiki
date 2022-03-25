@@ -2,7 +2,7 @@
 | --- | --- |
 | [Staff Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Staff-Management) | --- |
 | [Stock Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Stock-Management) | 95% |
-| [Phones Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Phones-Management) | --- |
+| [Phones Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Phones-Management) | 100% |
 | [Customer Management](https://github.com/No3Mc/PMAD-Phone-Selling-Store/wiki/Customer-Management) | --- |
 
 
