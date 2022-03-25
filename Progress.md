@@ -16,6 +16,8 @@ N/A <br>
 [PhoneSystemTesting](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PhoneSystemTesting/Stock) (100%) <br>
 
 # Phones Management <br>
-N/A <br>
+[PSSClasses](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PSSClasses/Phone)- (100%) <br>
+[PSSFrontOffice](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PSSFrontOffice/Phone) (100%) <br>
+[PhoneSystemTesting](https://github.com/No3Mc/PMAD-Phone-Selling-Store/tree/main/Phone%20Selling%20System/PhoneSystemTesting/Phone) (100%) <br>
 # Customer Management <br>
 N/A <br>
